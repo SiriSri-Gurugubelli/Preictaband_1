@@ -1,0 +1,552 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+
+    android:layout_width="match_parent"
+
+    android:layout_height="match_parent"
+
+    android:fillViewport="true"
+
+    android:background="#E8F2FF">
+
+    <LinearLayout
+
+        android:layout_width="match_parent"
+
+        android:layout_height="wrap_content"
+
+        android:orientation="vertical"
+
+        android:padding="20dp">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            android:layout_marginBottom="16dp"
+            android:src="@drawable/medical_banner"
+            android:scaleType="centerCrop"/>
+        <!-- TITLE -->
+
+        <TextView
+
+            android:layout_width="wrap_content"
+
+            android:layout_height="wrap_content"
+
+            android:text="🏥 Seizure Monitor"
+
+            android:textSize="30sp"
+
+            android:textStyle="bold"
+
+            android:textColor="#0F172A"/>
+
+        <TextView
+
+            android:layout_width="wrap_content"
+
+            android:layout_height="wrap_content"
+
+            android:text="Real Time Health Monitoring"
+
+            android:textSize="16sp"
+
+            android:textColor="#64748B"
+
+            android:layout_marginTop="4dp"/>
+
+
+        <!-- CONNECT BUTTON -->
+        <Button
+
+            android:id="@+id/connectButton"
+
+            android:layout_width="match_parent"
+
+            android:layout_height="60dp"
+
+            android:text="Connect Device"
+
+            android:textSize="18sp"
+
+            android:textStyle="bold"
+
+            android:textColor="#FFFFFF"
+
+            android:backgroundTint="#2563EB"
+
+            android:layout_marginTop="24dp"
+
+            android:layout_marginBottom="24dp"/>
+
+        <!-- DEVICE CARD -->
+
+        <LinearLayout
+
+            android:layout_width="280dp"
+
+            android:layout_height="wrap_content"
+
+            android:layout_gravity="center_horizontal"
+
+            android:orientation="vertical"
+
+            android:padding="18dp"
+
+            android:layout_marginTop="20dp"
+
+            android:background="@drawable/device_card"
+
+            android:elevation="6dp">
+
+            <TextView
+
+                android:layout_width="wrap_content"
+
+                android:layout_height="wrap_content"
+
+                android:text="📶 Device Status"
+
+                android:textSize="20sp"
+
+                android:textStyle="bold"
+
+                android:textColor="#1E40AF"/>
+
+            <TextView
+
+                android:id="@+id/connectionText"
+
+                android:layout_width="wrap_content"
+
+                android:layout_height="wrap_content"
+
+                android:layout_marginTop="12dp"
+
+                android:text="Disconnected"
+
+                android:textSize="26sp"
+
+                android:textStyle="bold"
+
+                android:textColor="#EF4444"/>
+
+        </LinearLayout>
+
+
+        <!-- HEART RATE CARD -->
+
+        <LinearLayout
+
+            android:layout_width="match_parent"
+
+            android:layout_height="wrap_content"
+
+            android:layout_marginTop="20dp"
+
+            android:orientation="horizontal"
+
+            android:gravity="center_vertical">
+
+            <ImageView
+
+                android:layout_width="100dp"
+
+                android:layout_height="100dp"
+
+                android:src="@drawable/heart_icon"
+
+                android:contentDescription="Heart"
+
+                android:layout_marginEnd="16dp"/>
+
+            <LinearLayout
+
+                android:layout_width="0dp"
+
+                android:layout_height="110dp"
+
+                android:layout_weight="1"
+
+                android:orientation="vertical"
+
+                android:padding="18dp"
+
+                android:background="@drawable/heart_card"
+
+                android:gravity="center_vertical">
+
+                <TextView
+
+                    android:layout_width="wrap_content"
+
+                    android:layout_height="wrap_content"
+
+                    android:text="Heart Rate"
+
+                    android:textSize="20sp"
+
+                    android:textStyle="bold"
+
+                    android:textColor="#7F1D1D"/>
+
+                <TextView
+
+                    android:id="@+id/hrText"
+
+                    android:layout_width="wrap_content"
+
+                    android:layout_height="wrap_content"
+
+                    android:layout_marginTop="8dp"
+
+                    android:text="-- BPM"
+
+                    android:textSize="30sp"
+
+                    android:textStyle="bold"
+
+                    android:textColor="#B91C1C"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+
+        <!-- PREDICTION CARD -->
+
+        <LinearLayout
+
+            android:layout_width="match_parent"
+
+            android:layout_height="wrap_content"
+
+            android:orientation="vertical"
+
+            android:background="@drawable/status_card"
+
+            android:padding="18dp"
+
+            android:layout_marginTop="18dp">
+
+            <TextView
+
+                android:layout_width="wrap_content"
+
+                android:layout_height="wrap_content"
+
+                android:text="🚨 Health Status"
+
+                android:textSize="20sp"
+
+                android:textStyle="bold"/>
+
+            <TextView
+
+                android:id="@+id/statusText"
+
+                android:layout_width="wrap_content"
+
+                android:layout_height="wrap_content"
+
+                android:text="Waiting for data..."
+
+                android:textSize="36sp"
+
+                android:textStyle="bold"
+
+                android:textColor="#14532D"
+
+                android:layout_marginTop="10dp"/>
+
+            <TextView
+
+                android:id="@+id/statusMessage"
+
+                android:layout_width="wrap_content"
+
+                android:layout_height="wrap_content"
+
+                android:text="Monitoring Patient"
+
+                android:textSize="16sp"
+
+                android:textColor="#64748B"
+
+                android:layout_marginTop="6dp"/>
+
+        </LinearLayout>
+
+
+
+        <!-- HISTORY CARD -->
+
+        <LinearLayout
+
+            android:layout_width="match_parent"
+
+            android:layout_height="wrap_content"
+
+            android:orientation="vertical"
+
+            android:background="@drawable/history_card"
+
+            android:padding="18dp"
+
+            android:layout_marginTop="18dp">
+
+            <TextView
+
+                android:layout_width="wrap_content"
+
+                android:layout_height="wrap_content"
+
+                android:text="📋 History"
+
+                android:textSize="20sp"
+
+                android:textStyle="bold"/>
+
+            <TextView
+
+                android:id="@+id/historyText"
+
+                android:layout_width="wrap_content"
+
+                android:layout_height="wrap_content"
+
+                android:text="No records"
+
+                android:textSize="16sp"
+
+                android:layout_marginTop="8dp"/>
+
+        </LinearLayout>
+
+
+
+        <!-- LAST UPDATE CARD -->
+
+        <LinearLayout
+
+            android:layout_width="match_parent"
+
+            android:layout_height="wrap_content"
+
+            android:orientation="vertical"
+
+            android:background="@drawable/update_card"
+
+            android:padding="20dp"
+
+            android:layout_marginTop="18dp">
+
+            <TextView
+
+                android:layout_width="wrap_content"
+
+                android:layout_height="wrap_content"
+
+                android:text="🕒 Last Update"
+
+                android:textSize="18sp"
+
+                android:textStyle="bold"/>
+
+            <TextView
+
+                android:id="@+id/lastUpdateText"
+
+                android:layout_width="wrap_content"
+
+                android:layout_height="wrap_content"
+
+                android:text="--:--:--"
+
+                android:textSize="18sp"
+
+                android:layout_marginTop="8dp"/>
+
+        </LinearLayout>
+
+    <LinearLayout
+
+        android:layout_width="match_parent"
+
+        android:layout_height="220dp"
+
+        android:orientation="vertical"
+
+        android:background="#FFFFFF"
+
+        android:padding="18dp"
+
+        android:layout_marginTop="20dp"
+
+        android:elevation="5dp">
+
+        <com.github.mikephil.charting.charts.LineChart
+            android:id="@+id/hrChart"
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            android:layout_marginTop="12dp"/>
+        <TextView
+
+            android:id="@+id/weeklyGraphText"
+
+            android:layout_width="match_parent"
+
+            android:layout_height="wrap_content"
+
+            android:layout_marginTop="12dp"
+
+            android:text="No data"
+
+            android:textSize="16sp"
+
+            android:textColor="#334155"/>
+
+    </LinearLayout>
+    <LinearLayout
+
+        android:layout_width="match_parent"
+
+        android:layout_height="wrap_content"
+
+        android:orientation="vertical"
+
+        android:background="#FFF7ED"
+
+        android:padding="18dp"
+
+        android:layout_marginTop="20dp"
+
+        android:elevation="5dp">
+
+        <TextView
+
+            android:layout_width="wrap_content"
+
+            android:layout_height="wrap_content"
+
+            android:text="⚠️ Risk Meter"
+
+            android:textSize="20sp"
+
+            android:textStyle="bold"/>
+
+        <ProgressBar
+
+            android:id="@+id/riskBar"
+
+            style="?android:attr/progressBarStyleHorizontal"
+
+            android:layout_width="match_parent"
+
+            android:layout_height="20dp"
+
+            android:layout_marginTop="16dp"
+
+            android:max="100"
+
+            android:progress="20"/>
+        <TextView
+            android:id="@+id/riskText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🟢 LOW RISK"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginTop="8dp"/>
+
+    </LinearLayout>
+    <LinearLayout
+
+        android:layout_width="match_parent"
+
+        android:layout_height="wrap_content"
+
+        android:orientation="vertical"
+
+        android:background="#F0FDF4"
+
+        android:padding="18dp"
+
+        android:layout_marginTop="20dp"
+
+        android:elevation="5dp">
+
+        <TextView
+
+            android:layout_width="wrap_content"
+
+            android:layout_height="wrap_content"
+
+            android:text="📋 Daily Summary"
+
+            android:textSize="20sp"
+
+            android:textStyle="bold"/>
+
+        <TextView
+
+            android:id="@+id/dailySummary"
+
+            android:layout_width="wrap_content"
+
+            android:layout_height="wrap_content"
+
+            android:text="No data available"
+
+            android:textSize="18sp"
+
+            android:layout_marginTop="14dp"/>
+
+    </LinearLayout>
+    <LinearLayout
+
+        android:layout_width="match_parent"
+
+        android:layout_height="wrap_content"
+
+        android:orientation="vertical"
+
+        android:background="#FEF2F2"
+
+        android:padding="18dp"
+
+        android:layout_marginTop="20dp"
+
+        android:layout_marginBottom="30dp"
+
+        android:elevation="5dp">
+
+        <TextView
+
+            android:layout_width="wrap_content"
+
+            android:layout_height="wrap_content"
+
+            android:text="📞 Caretaker Alert"
+
+            android:textSize="20sp"
+
+            android:textStyle="bold"/>
+
+        <TextView
+
+            android:id="@+id/caretakerStatus"
+
+            android:layout_width="wrap_content"
+
+            android:layout_height="wrap_content"
+
+            android:text="No alert"
+
+            android:textSize="18sp"
+
+            android:layout_marginTop="14dp"/>
+    </LinearLayout>
+    </LinearLayout>
+</ScrollView>
