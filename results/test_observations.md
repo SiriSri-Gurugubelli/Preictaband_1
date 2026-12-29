@@ -10,4 +10,5 @@
 ## Model Performance
 The Random Forest model performance and confusion matrix are shown in the main README.
 
-<p align="center"><img src="../images/sm_ml_1.jpeg" width="400"></p>
+<p align="center"><img src="../images/sm_ml_1.jpeg" width="250"> <img src="../images/sm_ml_2.jpeg" width="250"></p>
+<p align="center"><img src="../images/sm_ml_3.jpeg" width="250"> <img src="../images/sm_ml_4.jpeg" width="250"></p>
