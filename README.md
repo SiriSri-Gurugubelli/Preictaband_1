@@ -6,7 +6,7 @@
 
 **ESP32-C3 | MPU6050 | Heart Rate & SpO2 Sensing | Random Forest | Android App**
 
-[Prototype](images/prototype.jpg)
+<p align="center"><img src="images/preictaband_front.jpeg" width="300"> <img src="images/preictaband_back.jpeg" width="300"></p>
 
 </div>
 
@@ -39,18 +39,9 @@ When an abnormal condition is detected, the app raises an emergency alert and au
 
 ## System Architecture
 
-```text
-Heart Rate & SpO2 Sensor ----+
-                             |
-MPU6050 Motion Sensor -------+--> ESP32-C3 Super Mini --> ML Classification
-                             |              |
-                             |              v
-                             +------> Android App
-                                            |
-                              Normal / Emergency Alert
-                                            |
-                                    Caretaker Call
-''' 
+
+**MAX30102 + MPU6050** → **ESP32-C3 Super Mini** → **ML Classification** → **Android App** → **Normal / Emergency Alert** → **Caretaker Call**
+
 ---
 ## Hardware Components
 
@@ -111,6 +102,8 @@ Random Forest was selected because it achieved the highest accuracy among the ev
 | --- | --- | --- |
 | Actual Normal | 145 | 19 |
 | Actual Abnormal | 1 | 148 |
+<p align="center"><img src="images/sm_ml_1.jpeg" width="250"> <img src="images/sm_ml_2.jpeg" width="250"><img src="images/sm_ml_3.jpeg" width="250"> <img src="images/sm_ml_4.jpeg" width="250"></p>
+
 ---
 ## Mobile Application
 
@@ -126,8 +119,7 @@ The Seizure Monitor Android application displays:
 - Number of detected events
 - Caretaker alert status
 
-![App Dashboard](images/app_dashboard.jpg)
-![Emergency Alert](images/emergency_alert.jpg)
+<p align="center"><img src="images/sm_dashboard.jpeg" width="250"> <img src="images/sm_dashboard_emergency_alert.jpeg" width="250"><img src="images/sm_dashboard_2.jpeg" width="250"> <img src="images/sm_dashboard_3.jpeg" width="250"></p>
 
 ---
 ## Emergency Alert Flow
